@@ -36,17 +36,16 @@ namespace tpmodul8_103082400012
                 }
 
                 if (string.IsNullOrEmpty(loadedConfig.satuan_suhu))
-                    defaultConfig.satuan_suhu = loadedConfig.satuan_suhu;
+                    loadedConfig.satuan_suhu = defaultConfig.satuan_suhu;
 
                 if (loadedConfig.batas_hari_deman <= 0)
-                    defaultConfig.batas_hari_deman = loadedConfig.batas_hari_deman;
+                    loadedConfig.batas_hari_deman = defaultConfig.batas_hari_deman;
 
                 if (string.IsNullOrEmpty(loadedConfig.pesan_ditolak))
-                    defaultConfig.pesan_ditolak = loadedConfig.pesan_ditolak;
+                    loadedConfig.pesan_ditolak = defaultConfig.pesan_ditolak;
 
                 if (string.IsNullOrEmpty(loadedConfig.pesan_diterima))
-                    defaultConfig.pesan_diterima = loadedConfig.pesan_diterima;
-
+                    loadedConfig.pesan_diterima = defaultConfig.pesan_diterima;
 
                 return loadedConfig;
             }
